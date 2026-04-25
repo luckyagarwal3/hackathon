@@ -1,0 +1,10 @@
+body { font-family: Arial, sans-serif; background: #f8f8f8; margin: 0; padding: 0; }
+h1, h2 { color: #333; }
+form { background: #fff; padding: 20px; margin: 20px auto; width: 300px; border-radius: 8px; box-shadow: 0 2px 8px #ccc; }
+input[type="text"], input[type="password"] { width: 100%; padding: 8px; margin: 8px 0; border: 1px solid #ccc; border-radius: 4px; }
+button { background: #007bff; color: #fff; border: none; padding: 10px 16px; border-radius: 4px; cursor: pointer; }
+button:hover { background: #0056b3; }
+a { color: #007bff; text-decoration: none; }
+a:hover { text-decoration: underline; }
+ul { list-style: none; padding: 0; }
+li { background: #fff; margin: 8px 0; padding: 10px; border-radius: 4px; box-shadow: 0 1px 4px #ddd; }

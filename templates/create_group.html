@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Create Group</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h2>Create a Study Group</h2>
+    <form method="post">
+        <label>Subject: <input type="text" name="subject" required></label><br>
+        <button type="submit">Create Group</button>
+    </form>
+    <a href="{{ url_for('index') }}">Back to Home</a>
+</body>
+</html>

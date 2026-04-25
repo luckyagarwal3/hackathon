@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>All Groups</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h2>All Study Groups</h2>
+    <ul>
+        {% for group in groups %}
+            <li>{{ group.subject }} - <a href="{{ url_for('groups.join_group', group_id=group.id) }}">Join</a></li>
+        {% endfor %}
+    </ul>
+    <a href="{{ url_for('index') }}">Back to Home</a>
+</body>
+</html>
